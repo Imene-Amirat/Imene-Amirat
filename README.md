@@ -63,5 +63,5 @@ Responsive blog to publish articles with categories and login system.
 </p>
 
 <p align="center">
-  📩 Reach out to me at <a href="mailto:imene2004.amirat@gmail.com">imene2004.amirat@gmail.com</a>
+  📩 Reach out to me at <a href="mailto:imene2004.amirat@gmail.com">imene.amirate@gmail.com</a>
 </p>
